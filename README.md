@@ -15,7 +15,7 @@
 
 ![Telemetry](assets/telemetry.svg)
 
-<sub>Auto-updated daily via GitHub Actions · Last updated: <b>30 Nov 2026, 06:14 UTC</b> · 129 pull requests · 108 issues</sub>
+<sub>Auto-updated daily via GitHub Actions · Last updated: <b>01 Dec 2026, 14:20 UTC</b> · 129 pull requests · 108 issues</sub>
 
 ![Architecture](assets/arch.svg)
 
